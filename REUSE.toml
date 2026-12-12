@@ -47,3 +47,10 @@ path = "assets/projects/verkodo.png"
 precedence = "override"
 SPDX-FileCopyrightText = "falkOSS – Falcon Lake Open Source Software gUG (haftungsbeschränkt) i. G."
 SPDX-License-Identifier = "CC-BY-ND-4.0"
+
+# The birdokulo icon, a copy from birdokulo/brand.
+[[annotations]]
+path = "assets/projects/birdokulo.png"
+precedence = "override"
+SPDX-FileCopyrightText = "falkOSS – Falcon Lake Open Source Software gUG (haftungsbeschränkt) i. G."
+SPDX-License-Identifier = "CC-BY-ND-4.0"
