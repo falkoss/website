@@ -86,6 +86,7 @@ section h2::before { content: "// "; color: var(--steel); }
 .project img { width: 64px; height: 64px; display: block; }
 .project h3 { margin: 0 0 6px; font: 700 20px var(--mono); }
 /* two columns from six projects on; one again on narrow screens */
+.intro { margin: 0 0 24px; max-width: 72ch; color: var(--reed); }
 .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 /* falkOSS labs always comes last; with an odd number of cards it spans both columns */
 .projects > .project.labs:nth-child(odd) { grid-column: 1 / -1; }
