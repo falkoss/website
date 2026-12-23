@@ -54,3 +54,10 @@ path = "assets/projects/birdokulo.png"
 precedence = "override"
 SPDX-FileCopyrightText = "falkOSS – Falcon Lake Open Source Software gUG (haftungsbeschränkt) i. G."
 SPDX-License-Identifier = "CC-BY-ND-4.0"
+
+# The plektaro and uflosc icons, copies from plektaro/brand and uflosc/brand.
+[[annotations]]
+path = ["assets/projects/plektaro.png", "assets/projects/uflosc.png"]
+precedence = "override"
+SPDX-FileCopyrightText = "falkOSS – Falcon Lake Open Source Software gUG (haftungsbeschränkt) i. G."
+SPDX-License-Identifier = "CC-BY-ND-4.0"
